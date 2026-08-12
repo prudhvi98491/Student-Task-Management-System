@@ -1,6 +1,7 @@
-# 🎓 UniTask — Student Task Management System
+# 🎓 Student Task Management System
 
-UniTask is a full-stack, role-based Web Application designed to streamline task assignment, course management, progress tracking, and student-teacher communication. Built using **React (TypeScript + Vite)** for a premium dark-themed user interface, and **Node.js (Express + SQLite)** for a lightweight, secure backend.
+This is a full-stack, role-based Web Application designed to streamline task assignment, course management, progress tracking, and student-teacher communication. Built using **React (TypeScript + Vite)** for a premium dark-themed user interface, and **Node.js (Express + SQLite)** for a lightweight, secure backend.
+
 
 ---
 
