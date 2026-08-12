@@ -55,7 +55,7 @@ erDiagram
     Users {
         INTEGER id PK
         TEXT name
-        TEXT email UNIQUE
+        TEXT email UK
         TEXT password_hash
         TEXT role "student / faculty"
     }
