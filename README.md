@@ -67,8 +67,8 @@ erDiagram
     }
 
     Course_Students {
-        INTEGER course_id PK, FK
-        INTEGER student_id PK, FK
+        INTEGER course_id PK,FK
+        INTEGER student_id PK,FK
     }
 
     Tasks {
